@@ -1,0 +1,61 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║           VIRALVIDEOAI - HƯỚNG DẪN PUSH CODE                ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+👋 XIN CHÀO! Bạn muốn push code lên GitHub?
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 MỞ FILE NÀY:
+
+    ➡️  BẮT-ĐẦU-TẠI-ĐÂY.md
+
+File đó sẽ chỉ bạn chọn hướng dẫn phù hợp nhất!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 HOẶC CHỌN NHANH:
+
+   [1] BẠN MỚI HOÀN TOÀN?
+       ➡️  Mở: HƯỚNG-DẪN-CHO-NGƯỜI-MỚI.md
+       📖 Hướng dẫn siêu chi tiết từng bước
+
+   [2] MUỐN NHANH?
+       ➡️  Mở: TÓM-TẮT-NHANH.md
+       ⚡ Chỉ 5 bước, 10 phút
+
+   [3] KHÔNG THÍCH LỆNH?
+       ➡️  Download GitHub Desktop:
+       🖥️  https://desktop.github.com/
+       (Không cần gõ lệnh gì!)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 KHUYẾN NGHỊ:
+
+   ✅ Cách dễ nhất: GITHUB DESKTOP
+   ✅ Cách học tốt nhất: HƯỚNG-DẪN-CHO-NGƯỜI-MỚI.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 TẤT CẢ FILES HƯỚNG DẪN:
+
+   📘 BẮT-ĐẦU-TẠI-ĐÂY.md          (Chọn hướng dẫn)
+   📖 HƯỚNG-DẪN-CHO-NGƯỜI-MỚI.md   (Chi tiết nhất)
+   ⚡ TÓM-TẮT-NHANH.md             (5 bước ngắn gọn)
+   📝 CHEAT-SHEET.md               (Lệnh tham khảo)
+   🤖 AUTO-PUSH.ps1                (Script tự động)
+   📚 GIT_GUIDE.md                 (Git docs đầy đủ)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 BẮT ĐẦU NGAY:
+
+   Mở file: BẮT-ĐẦU-TẠI-ĐÂY.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Chúc bạn thành công! 🎉
+
